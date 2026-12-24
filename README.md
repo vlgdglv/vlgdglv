@@ -28,39 +28,56 @@
 <!-- Empty for now but will be full little by little🤘👊💪-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C504%20hrs%2016%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-127%20hrs%2044%20mins-blue?style=flat)
-
 📊 **This Week I Spent My Time On** 
 
 ```text
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Bash                     12 hrs 31 mins      ████████████░░░░░░░░░░░░░   49.25 % 
-Python                   9 hrs 37 mins       █████████░░░░░░░░░░░░░░░░   37.82 % 
-YAML                     1 hr 15 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
-Markdown                 1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
-JSON                     29 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
+Python                   6 hrs 21 mins       ██████████████████░░░░░░░   70.87 % 
+Markdown                 1 hr 6 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
+Other                    50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
+JSON                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.98 % 
+Bash                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 
 🔥 Editors: 
-Cursor                   24 hrs 7 mins       ████████████████████████░   94.83 % 
-VS Code                  1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
+Claude Code              4 hrs 36 mins       █████████████░░░░░░░░░░░░   51.33 % 
+Cursor                   1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.70 % 
+VS Code                  1 hr 31 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
+Codex Vscode             1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
 
 💻 Operating System: 
-Linux                    24 hrs 12 mins      ████████████████████████░   95.13 % 
-Mac                      1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
+Linux                    7 hrs 8 mins        ████████████████████░░░░░   79.66 % 
+Mac                      1 hr 49 mins        █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 6 hrs 8 mins (68.46%)
+
+✍️ 6,033 lines written by AI, 1,108 lines written by hand (84.48% AI-written)
+
+🔤 12,915,651 Input Tokens, 1,111,423 Output Tokens
+
+💵 $78.87 Estimated AI Cost This Week
+
+🧠 14 AI Sessions, 35 AI Prompts
+
+Sonnet                   6,275 lines         ████████████████████████░   95.16 % 
+GPT                      253 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+Haiku                    66 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 84.48% of written lines came from AI
+📝 Concise Prompter — average 416 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 14.51% of changed lines were hand-edited
 ```
 
 
- Last Updated on 01/11/2026 04:18:42 UTC
+ Last Updated on 24/12/2026 05:54:21 UTC
 <!--END_SECTION:waka-->
 
 <br>
