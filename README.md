@@ -28,9 +28,9 @@
 <!-- Empty for now but will be full little by little🤘👊💪-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C597%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C600%20hrs%2026%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-141%20hrs%2029%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-143%20hrs%2056%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -38,50 +38,50 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   8 hrs 12 mins       █████████████████░░░░░░░░   69.36 % 
-Other                    1 hr 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
-Markdown                 1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.72 % 
-YAML                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
-JSON                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
+Python                   7 hrs 56 mins       ███████████████░░░░░░░░░░   60.57 % 
+Other                    2 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   21.28 % 
+Markdown                 1 hr 38 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
+YAML                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+JSON                     15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
 
 🔥 Editors: 
-Claude Code              6 hrs 39 mins       ██████████████░░░░░░░░░░░   56.26 % 
-VS Code                  2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.60 % 
-Cursor                   1 hr 50 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
-Codex Vscode             1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
+Claude Code              6 hrs 42 mins       █████████████░░░░░░░░░░░░   51.26 % 
+Codex Vscode             2 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.71 % 
+VS Code                  2 hrs 12 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
+Cursor                   1 hr 51 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.22 % 
 
 💻 Operating System: 
-Linux                    9 hrs 24 mins       ████████████████████░░░░░   79.39 % 
-Mac                      2 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   20.61 % 
+Linux                    9 hrs 29 mins       ██████████████████░░░░░░░   72.42 % 
+Mac                      3 hrs 36 mins       ███████░░░░░░░░░░░░░░░░░░   27.58 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 33 mins (72.25%)
+⏱ AI Coding Time: 9 hrs 49 mins (74.98%)
 
-✍️ 5,972 lines written by AI, 1,250 lines written by hand (82.69% AI-written)
+✍️ 4,123 lines written by AI, 1,294 lines written by hand (76.11% AI-written)
 
-🔤 14,984,525 Input Tokens, 1,297,849 Output Tokens
+🔤 15,215,515 Input Tokens, 1,368,178 Output Tokens
 
-💵 $92.17 Estimated AI Cost This Week
+💵 $120.38 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 62 AI Prompts
+🧠 21 AI Sessions, 75 AI Prompts
 
-Sonnet                   5,978 lines         ███████████████████████░░   91.50 % 
-GPT                      489 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   07.49 % 
-Haiku                    66 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+Sonnet                   3,568 lines         ██████████████████████░░░   86.54 % 
+GPT                      489 lines           ███░░░░░░░░░░░░░░░░░░░░░░   11.86 % 
+Haiku                    66 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 82.69% of written lines came from AI
-📄 Detailed Prompter — average 668 characters per prompt
+🤖 AI-Driven — 76.11% of written lines came from AI
+📄 Detailed Prompter — average 987 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 16.21% of changed lines were hand-edited
+🚀 High AI Trust — 24.13% of changed lines were hand-edited
 ```
 
 
- Last Updated on 25/12/2026 04:36:38 UTC
+ Last Updated on 26/12/2026 04:32:54 UTC
 <!--END_SECTION:waka-->
 
 <br>
